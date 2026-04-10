@@ -1,0 +1,104 @@
+.topbar {
+    position: relative;
+    height: var(--topbar-height);
+    background: url('https://images.unsplash.com/photo-1586953208448-b95a79798f07?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80') no-repeat center center;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+}
+
+.topbar-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.4);
+    z-index: 1;
+}
+
+.topbar-header {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 1.5rem var(--content-padding);
+    color: var(--white);
+}
+
+.topbar-branding {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.topbar-title {
+    margin: 0;
+    font-weight: 600;
+    font-size: var(--font-size-xl);
+}
+
+.menu-toggle {
+    color: var(--white);
+    font-size: 1.5rem;
+    margin-top: 3px;
+}
+
+.topbar-date {
+    font-weight: 600;
+    font-size: var(--font-size-lg);
+    margin-top: 10px;
+}
+
+.main-content {
+    position: relative;
+    z-index: 3;
+    padding: 0 var(--content-padding);
+    margin-top: -80px;
+}
+
+.content-card {
+    background: var(--white);
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow-sm);
+    padding: 1.25rem var(--content-padding);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.user-dropdown {
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #333;
+    font-weight: 500;
+}
+
+.user-dropdown i.fa-circle-user {
+    font-size: 2rem;
+}
+
+.user-dropdown i.fa-chevron-down {
+    font-size: 0.8rem;
+    margin-left: 5px;
+}
+
+.dropdown-menu {
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow-md);
+    border: 1px solid #eee;
+    padding: 0.5rem 0;
+}
+
+.dropdown-item {
+    padding: 0.5rem 1.5rem;
+    font-weight: 500;
+    color: var(--primary-color);
+}
+
+.dropdown-item:hover {
+    background-color: #f8f9fc;
+}
